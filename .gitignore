@@ -1,0 +1,10 @@
+# local logs — only generated post-install on a user's machine
+*.log
+.bypass-on
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
